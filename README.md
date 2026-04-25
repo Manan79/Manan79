@@ -1,15 +1,100 @@
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mannan_sood) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mannan-sood-a38688253/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manansood732004@gmail.com) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Manan79&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Manan79&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Manan79&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=800&size=30&duration=3500&pause=1200&color=00C2FF&center=true&vCenter=true&width=900&lines=Hello%2C+I'm+Manan+Sood;AI%2FML+Engineer+%7C+Building+Intelligent+Systems;Exploring+LLMs+%26+Agentic+AI">
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Manan79&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧠 About Me
+
+* 🤖 AI/ML Engineer focused on real-world intelligent systems
+* 📊 Strong in Machine Learning, NLP & Data Science
+* ⚙️ Building AI apps using Streamlit, LangGraph & Python
+* 🚀 Exploring LLMs, RAG & Agentic AI
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://github.com/Manan79">
+<img src="https://skillicons.dev/icons?i=github" height="30" />
+</a>
+<a href="YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin" height="30" />
+</a>
+</p>
+
+---
+
+## ⚙️ Tech Stack
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,pandas,numpy,sklearn,tensorflow,docker,git,github,mongodb,mysql&perline=12" />
+</p>
+
+---
+
+## 🧠 Dashboard Overview
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Manan79&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://streak-stats.demolab.com?user=Manan79&theme=tokyonight&hide_border=true" width="49%" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manan79&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
+</p>
+
+---
+
+## 📊 Activity Analytics
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Manan79&theme=tokyo-night&hide_border=true" width="95%" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=Youtube-comment-analyser&theme=tokyonight&hide_border=true" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=Heart-Disease-Prediction-Model&theme=tokyonight&hide_border=true" width="45%" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=AI-Jury&theme=tokyonight&hide_border=true" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=News-Authenticity-Predictor&theme=tokyonight&hide_border=true" width="45%" />
+</p>
+
+
+---
+
+## 📅 Contribution Heatmap
+
+<p align="center">
+<img src="https://ghchart.rshah.org/Manan79" width="90%" />
+</p>
+
+---
+
+## 🎯 Current Focus
+
+<p align="center">
+
+🔹 Agentic AI Systems
+🔹 LLM + RAG Integration
+🔹 Deep Learning & NLP
+🔹 Production-level ML apps
+
+</p>
+
+---
+
+## 👀 Profile Views
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Manan79&color=blue" />
+</p>
+
+---
