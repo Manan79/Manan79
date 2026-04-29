@@ -59,7 +59,7 @@
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=Youtube-comment-analyser&theme=tokyonight&hide_border=true" width="45%" />
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=Heart-Disease-Prediction-Model&theme=tokyonight&hide_border=true" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=JobPilot-AI&theme=tokyonight&hide_border=true" width="45%" />
 </p>
 
 <p align="center">
