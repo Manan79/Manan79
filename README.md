@@ -49,19 +49,6 @@
 ---
 
 
-## 🧠 Dashboard Overview
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Manan79&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://streak-stats.demolab.com?user=Manan79&theme=tokyonight&hide_border=true" width="49%" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manan79&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
-</p>
-
----
-
 ## 📊 Activity Analytics
 
 <p align="center">
