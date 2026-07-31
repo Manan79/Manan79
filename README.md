@@ -9,7 +9,7 @@
 * 🤖 AI/ML Engineer focused on real-world intelligent systems
 * 📊 Strong in Machine Learning, NLP & Data Science
 * ⚙️ Building AI apps using Streamlit, LangGraph & Python
-* 🚀 Exploring LLMs, RAG & Agentic AI
+* 🚀 Exploring LLMs, RAG & Agentic AI and it's frameworks
 
 ---
 
