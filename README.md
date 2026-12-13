@@ -65,7 +65,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=AI-Jury&theme=tokyonight&hide_border=true" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=Multi_agent_system&theme=tokyonight&hide_border=true" width="45%" />
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Manan79&repo=News-Authenticity-Predictor&theme=tokyonight&hide_border=true" width="45%" />
 </p>
 
